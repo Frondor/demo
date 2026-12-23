@@ -32,7 +32,7 @@ Para agregar otra landing, crear `src/pages/<nombre>.astro` y ubicar sus recurso
 
 ## GitHub Pages
 
-El workflow publica cada push a **master** y también permite ejecución manual. Build con Node 24 y lockfile npm; deploy mediante el entorno `github-pages`. En Settings → Pages debe estar seleccionada la fuente **GitHub Actions**. Los cambios en otras ramas no se publican. El repositorio conserva su visibilidad original.
+El workflow publica cada push a **master** y también permite ejecución manual. Build con Node 24 y lockfile npm; deploy mediante el entorno `github-pages`. En Settings → Pages debe estar seleccionada la fuente **GitHub Actions**. Los cambios en otras ramas no se publican. El repositorio es público y GitHub Pages está configurado con fuente GitHub Actions y HTTPS.
 
 ## Modelo y licencias
 
