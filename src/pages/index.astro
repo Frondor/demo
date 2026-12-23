@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const zuly = `${import.meta.env.BASE_URL}zuly/`;
+---
+<BaseLayout title="Frondor — demos" description="Una colección de landings y experiencias web de Frondor.">
+  <link slot="head" rel="stylesheet" href={`${import.meta.env.BASE_URL}zuly/fonts.css`} />
+  <main>
+    <p class="eyebrow">FRONDOR / DEMOS</p>
+    <h1>Ideas en movimiento.</h1>
+    <a href={zuly} aria-label="Explorar ZULY">
+      <span><small>01 / EXPERIENCIA 3D</small><strong>ZULY</strong><span>Azul perlado. Negro piano.</span></span>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+  </main>
+</BaseLayout>
+<style is:global>
+  *{box-sizing:border-box}body{margin:0;background:#03060b;color:#f4f7ff;font-family:Arial,sans-serif}main{width:min(1040px,100%);margin:auto;padding:clamp(48px,8vw,120px) 24px}.eyebrow{font-size:12px;letter-spacing:.18em;color:#adbed9}h1{font-family:Unbounded,Arial,sans-serif;font-size:clamp(32px,5vw,64px);line-height:1.2;letter-spacing:-.045em;margin:32px 0 72px}a{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:36px 0;border-top:1px solid #26334c;border-bottom:1px solid #26334c;color:inherit;text-decoration:none}a>span:first-child{display:grid;gap:18px}small{font-size:11px;letter-spacing:.12em;color:#adbed9}strong{font-family:Unbounded,Arial,sans-serif;font-size:clamp(36px,6vw,72px);letter-spacing:-.04em}a span span{font-size:14px;color:#adbed9}.arrow{font-size:40px;color:#8ab3ff}a:hover strong{color:#8ab3ff}a:focus-visible{outline:2px solid #8ab3ff;outline-offset:8px}
+</style>

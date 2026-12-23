@@ -1,0 +1,4 @@
+* text=auto
+*.glb -text
+*.hdr -text
+*.ttf -text
