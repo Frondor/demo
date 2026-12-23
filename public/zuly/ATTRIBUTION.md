@@ -16,10 +16,8 @@ Por indicación del usuario, la landing no muestra un footer de créditos ni un 
 ## Dependencias
 
 - Google model-viewer 4.4.0, Apache-2.0: https://github.com/google/model-viewer . Copia local de distribución oficial de Google. Documentación: https://modelviewer.dev/.
-- Barlow Condensed, SIL OFL 1.1: https://fonts.google.com/specimen/Barlow+Condensed . Licencia en assets/fonts/Barlow-OFL.txt.
 - Manrope, SIL OFL 1.1: https://fonts.google.com/specimen/Manrope . Licencia en assets/fonts/Manrope-OFL.txt.
 - Unbounded variable, SIL OFL 1.1, desde el repositorio oficial Google Fonts: https://github.com/google/fonts/tree/main/ofl/unbounded . Licencia en assets/fonts/Unbounded-OFL.txt. Tipografía de la landing rediseñada.
-- Dos entornos de iluminación opcionales de Poly Haven se conservan como recursos de trabajo: Studio Small 03 por Greg Zaal, https://polyhaven.com/a/studio_small_03 ; Studio Small 08 por Sergej Majboroda, https://polyhaven.com/a/studio_small_08 . Ambos CC0: https://polyhaven.com/license . La landing usa por defecto el HDR propio `detailing-bars.hdr`; los entornos anteriores quedan disponibles como alternativas.
-- Las cuatro fotografías y la muestra de grano de `references/` fueron aportadas por el usuario y se conservan solo como referencias del proyecto. No aparecen publicadas en la landing.
+- Las fotografías y la muestra de grano aportadas por el usuario se conservan en el proyecto local de modelado; no forman parte de este repositorio ni de la publicación.
 
 Este proyecto es una exploración independiente y no tiene afiliación oficial con Suzuki.

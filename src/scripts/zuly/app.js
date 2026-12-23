@@ -154,5 +154,5 @@ document.querySelector('#retry-button').addEventListener('click', () => location
 if (location.protocol === 'file:') {
   loadPanel.hidden = true;
   errorPanel.hidden = false;
-  document.querySelector('#error-message').textContent = 'Abrí “Abrir landing.cmd” en la carpeta del proyecto para iniciar el visor local.';
+  document.querySelector('#error-message').textContent = 'Ejecutá npm run dev desde la carpeta demo para abrir el visor con Astro.';
 }
